@@ -1,0 +1,7 @@
+
+shiboken6 exit: 
+shiboken ok
+
+PySide6 output:
+pyside ok
+
