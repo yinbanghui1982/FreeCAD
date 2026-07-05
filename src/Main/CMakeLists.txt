@@ -4,6 +4,12 @@ configure_file(freecad.rc.cmake ${CMAKE_CURRENT_BINARY_DIR}/freecad.rc)
 configure_file(freecadCmd.rc.cmake ${CMAKE_CURRENT_BINARY_DIR}/freecadCmd.rc)
 file(COPY icon.ico DESTINATION ${CMAKE_CURRENT_BINARY_DIR})
 
+if(MSVC)
+    set(_icon_path ${CMAKE_CURRENT_SOURCE_DIR}/icon.ico)
+    set_source_files_properties(${CMAKE_CURRENT_BINARY_DIR}/freecad.rc PROPERTIES OBJECT_DEPENDS "${_icon_path}")
+    set_source_files_properties(${CMAKE_CURRENT_BINARY_DIR}/freecadCmd.rc PROPERTIES OBJECT_DEPENDS "${_icon_path}")
+endif()
+
 ######################## FreeCADMain ########################
 if(BUILD_GUI)
 

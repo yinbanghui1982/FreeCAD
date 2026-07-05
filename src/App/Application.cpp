@@ -1388,6 +1388,9 @@ std::string Application::getNameWithVersion()
     auto minor = config["BuildVersionMinor"];
     auto point = config["BuildVersionPoint"];
     auto suffix = config["BuildVersionSuffix"];
+    if (point == "0" && suffix.empty()) {
+        return fmt::format("{} {}.{}", appname, major, minor);
+    }
     return fmt::format("{} {}.{}.{}{}", appname, major, minor, point, suffix);
 }
 
