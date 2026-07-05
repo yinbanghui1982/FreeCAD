@@ -196,15 +196,15 @@ int main(int argc, char** argv)
 #endif
 
     // Name and Version of the Application
-    App::Application::Config()["ExeName"] = "FreeCAD";
-    App::Application::Config()["ExeVendor"] = "FreeCAD";
+    App::Application::Config()["ExeName"] = "纳智工软";
+    App::Application::Config()["ExeVendor"] = "纳智工软";
     App::Application::Config()["AppDataSkipVendor"] = "true";
     App::Application::Config()["MaintainerUrl"] = "https://freecad.org";
 
     // set the banner (for logging and console)
     App::Application::Config()["CopyrightInfo"] = sBanner;
-    App::Application::Config()["AppIcon"] = "freecad";
-    App::Application::Config()["SplashScreen"] = "freecadsplash";
+    App::Application::Config()["AppIcon"] = "nazhigongruan";
+    App::Application::Config()["SplashScreen"] = "nazhigongruan_splash";
     App::Application::Config()["AboutImage"] = App::Application::isDevelopmentVersion()
         ? "freecadaboutdev"
         : "freecadabout";
@@ -213,8 +213,9 @@ int main(int argc, char** argv)
     App::Application::Config()["SplashAlignment"] = "Bottom|Left";
     App::Application::Config()["SplashTextColor"] = "#418FDE";
     App::Application::Config()["SplashWarningColor"] = "#CA333B";
-    App::Application::Config()["SplashInfoColor"] = "#000000";
-    App::Application::Config()["SplashInfoPosition"] = "6,75";
+    App::Application::Config()["SplashInfoColor"] = "#0B3558";
+    App::Application::Config()["SplashInfoExeName"] = "";
+    App::Application::Config()["SplashInfoPosition"] = "470,340";
     App::Application::Config()["DesktopFileName"] = "org.freecad.FreeCAD";
 
     try {
